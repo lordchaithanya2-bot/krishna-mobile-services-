@@ -1,0 +1,6 @@
+{
+  "name": "Krishna Mobile Services",
+  "description": "A premium digital services hub for high-quality printing, online applications, ticket booking, bill payments, and mobile repairs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
